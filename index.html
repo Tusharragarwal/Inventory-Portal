@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory & Stock Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>ITTechGenie Inventory Portal</h1>
+
+    <div class="form-section">
+
+        <h2>Register New Item</h2>
+
+        <form id="itemForm">
+
+            <input
+            type="text"
+            id="itemName"
+            placeholder="Item Name"
+            required>
+
+            <select id="category" required>
+
+                <option value="">Select Category</option>
+
+                <option>Computer Accessories</option>
+
+                <option>Networking Equipment</option>
+
+                <option>Training Materials</option>
+
+                <option>Consumables</option>
+
+            </select>
+
+            <input
+            type="number"
+            id="quantity"
+            placeholder="Quantity"
+            min="0"
+            required>
+
+            <input
+            type="number"
+            id="threshold"
+            placeholder="Reorder Threshold"
+            min="0"
+            required>
+
+            <button type="submit">
+                Add Inventory Item
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Total Items</h3>
+            <p id="totalItems">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Quantity</h3>
+            <p id="totalQuantity">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Low Stock Items</h3>
+            <p id="lowStockCount">0</p>
+        </div>
+
+    </div>
+
+    <h2>Inventory Records</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Threshold</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="inventoryTable">
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
